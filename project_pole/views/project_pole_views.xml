@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="project_pole_view_tree" model="ir.ui.view">
+        <field name="name">project.pole.tree</field>
+        <field name="model">project.pole</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle" />
+                <field name="name" />
+                <field name="code" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="active" invisible="1" />
+            </tree>
+        </field>
+    </record>
+    <record id="project_pole_view_form" model="ir.ui.view">
+        <field name="name">project.pole.form</field>
+        <field name="model">project.pole</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1>
+                            <field name="name" />
+                        </h1>
+                    </div>
+                    <group>
+                        <field name="code" />
+                        <field name="company_id" groups="base.group_multi_company" />
+                        <field name="active" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="project_pole_view_search" model="ir.ui.view">
+        <field name="name">project.pole.search</field>
+        <field name="model">project.pole</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="code" />
+                <filter
+                    name="inactive"
+                    string="Archived"
+                    domain="[('active', '=', False)]"
+                />
+                <field name="company_id" groups="base.group_multi_company" />
+            </search>
+        </field>
+    </record>
+    <record id="project_pole_action" model="ir.actions.act_window">
+        <field name="name">Poles</field>
+        <field name="res_model">project.pole</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+    <menuitem
+        id="project_pole_menu"
+        name="Poles"
+        parent="project.menu_project_config"
+        action="project_pole_action"
+        groups="project_pole.group_project_pole_manager"
+        sequence="21"
+    />
+</odoo>
