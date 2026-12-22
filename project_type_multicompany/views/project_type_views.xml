@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="project_type_form_company" model="ir.ui.view">
+        <field name="name">project.type.form.company</field>
+        <field name="model">project.type</field>
+        <field name="inherit_id" ref="project_type.project_type_form" />
+        <field name="arch" type="xml">
+            <field name="code" position="after">
+                <field name="company_id" />
+            </field>
+            <field name="parent_id" position="attributes">
+                <attribute name="domain">[('company_id', '=', company_id)]</attribute>
+            </field>
+        </field>
+    </record>
+    <record id="project_type_search_company" model="ir.ui.view">
+        <field name="name">project.type.search.company</field>
+        <field name="model">project.type</field>
+        <field name="inherit_id" ref="project_type.project_type_search" />
+        <field name="arch" type="xml">
+            <field name="parent_id" position="after">
+                <field name="company_id" />
+            </field>
+        </field>
+    </record>
+</odoo>
