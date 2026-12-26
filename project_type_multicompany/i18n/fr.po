@@ -1,0 +1,69 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* project_type_multicompany
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Simon Maillard <simon@ogesta.fr>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: project_type_multicompany
+#. odoo-python
+#: code:addons/project_type_multicompany/models/project_type.py:0
+#, python-format
+msgid "A project subtype must belong to the same company as its parent type."
+msgstr ""
+"Un sous-type de projet doit appartenir à la même société que son type "
+"parent."
+
+#. module: project_type_multicompany
+#: model:ir.model.fields,field_description:project_type_multicompany.field_project_type__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: project_type_multicompany
+#: model:ir.model,name:project_type_multicompany.model_project_project
+msgid "Project"
+msgstr "Projet"
+
+#. module: project_type_multicompany
+#: model:ir.model,name:project_type_multicompany.model_project_type
+msgid "Project Type"
+msgstr "Type de projet"
+
+#. module: project_type_multicompany
+#: model:res.groups,name:project_type_multicompany.group_project_type_manager
+msgid "Project Types Manager"
+msgstr "Gestionnaire des types de projet"
+
+#. module: project_type_multicompany
+#: model:ir.model,name:project_type_multicompany.model_project_task
+msgid "Task"
+msgstr "Tâche"
+
+#. module: project_type_multicompany
+#. odoo-python
+#: code:addons/project_type_multicompany/models/project_project.py:0
+#, python-format
+msgid "The project type must belong to the project company."
+msgstr "Le type de projet doit appartenir à la société du projet."
+
+#. module: project_type_multicompany
+#. odoo-python
+#: code:addons/project_type_multicompany/models/project_task.py:0
+#, python-format
+msgid "The task type must belong to the task company."
+msgstr "Le type de tâche doit appartenir à la société de la tâche."
+
+#. module: project_type_multicompany
+#: model:ir.model.fields,field_description:project_type_multicompany.field_project_project__type_id
+#: model:ir.model.fields,field_description:project_type_multicompany.field_project_task__type_id
+msgid "Type"
+msgstr ""
