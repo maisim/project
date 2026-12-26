@@ -78,6 +78,8 @@ msgstr ""
 #: model:ir.model.fields,field_description:project_pole.field_project_project__pole_ids
 #: model:ir.model.fields,field_description:project_pole.field_project_task__pole_ids
 #: model:ir.ui.menu,name:project_pole.project_pole_menu
+#: model_terms:ir.ui.view,arch_db:project_pole.project_pole_project_search
+#: model_terms:ir.ui.view,arch_db:project_pole.project_pole_task_search
 msgid "Poles"
 msgstr ""
 

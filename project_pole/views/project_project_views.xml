@@ -14,4 +14,21 @@
             </field>
         </field>
     </record>
+    <record id="project_pole_project_search" model="ir.ui.view">
+        <field name="name">project.project.search.poles</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.view_project_project_filter" />
+        <field name="arch" type="xml">
+            <field name="tag_ids" position="after">
+                <field name="pole_ids" />
+            </field>
+            <xpath expr="//group[@expand='0']" position="inside">
+                <filter
+                    string="Poles"
+                    name="group_by_pole"
+                    context="{'group_by': 'pole_ids'}"
+                />
+            </xpath>
+        </field>
+    </record>
 </odoo>
